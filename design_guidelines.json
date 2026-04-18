@@ -1,0 +1,126 @@
+{
+  "global_design_system": {
+    "theme": "dark",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) - Dark Mode Technical",
+    "core_philosophy": "Functional beauty. Information clarity over decoration. Dark theme with high-visibility accents and strict grid hierarchies.",
+    "colors": {
+      "base": {
+        "background": "#09090B",
+        "surface": "#121212",
+        "surface_elevated": "#18181B",
+        "text_primary": "#FFFFFF",
+        "text_secondary": "#A1A1AA",
+        "text_muted": "#71717A"
+      },
+      "brand": {
+        "primary": "#2563EB",
+        "primary_hover": "#1D4ED8",
+        "primary_foreground": "#FFFFFF"
+      },
+      "functional": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "danger": "#EF4444",
+        "border": "#27272A",
+        "border_subtle": "#18181B"
+      }
+    },
+    "typography": {
+      "families": {
+        "heading": "Cabinet Grotesk, sans-serif",
+        "body": "IBM Plex Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scales": {
+        "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none font-medium",
+        "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-tight",
+        "h3": "text-xl sm:text-2xl tracking-tight",
+        "h4": "text-lg sm:text-xl font-medium",
+        "body": "text-base leading-relaxed text-zinc-300",
+        "small": "text-sm text-zinc-400",
+        "overline": "text-[10px] sm:text-xs uppercase tracking-[0.2em] font-medium text-zinc-500"
+      }
+    },
+    "spacing_and_layout": {
+      "padding_scale": "Use generous padding for containers: p-6, p-8, p-12. Avoid cramped p-2/p-4 unless deep in a widget.",
+      "grid_mode_a_landing": "The 'Tetris' Grid: grid-cols-1 md:grid-cols-12 gap-8. High asymmetry. Mix col-span-8, col-span-4, col-span-full.",
+      "grid_mode_b_dashboard": "The 'Control Room' Grid: grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4. Every pixel utilized. h-full on children.",
+      "alignment": "Left-align paragraphs, inputs, labels, and tabular data. Only center-align Hero headlines if balanced."
+    },
+    "surfaces_and_borders": {
+      "marketing_cards": "Use 'The Tracing Beam' concept for feature highlights (subtle glowing border using border-primary/50 on hover).",
+      "dashboard_widgets": "The 'Technical Grid' Look: Flat background (bg-zinc-950), 1px solid border (border-border/40). NO soft shadows.",
+      "headers": "Solid background (bg-zinc-950/90) with heavy backdrop-blur-xl and a hard 1px bottom border (border-zinc-800)."
+    }
+  },
+  "feature_implementations": {
+    "landing_page": {
+      "hero": "Dark abstract background image with a bg-black/60 overlay. Massive H1 (Cabinet Grotesk). CTA Button in solid primary color.",
+      "features": "Bento grid layout. High contrast text.",
+      "components": "Use pure HTML/Tailwind for layout structural freedom."
+    },
+    "auth_pages": {
+      "layout": "Split screen layout. Left side: dark abstract technology image with a deep gradient overlay. Right side: minimalist form.",
+      "form": "Shadcn Form, Input, Button. Google OAuth button with secondary styling (bg-zinc-900 border-zinc-800)."
+    },
+    "interview_dashboard": {
+      "layout": "Side navigation (collapsible or fixed). Top header for user profile.",
+      "role_picker": "Grid of selectable, sharp-edged cards. Hover state changes border to primary.",
+      "resume_upload": "Dashed border area (border-zinc-700) with hover state changing to border-primary. Show extracted skills as small sharp chips (bg-zinc-900 text-xs tracking-widest)."
+    },
+    "live_session": {
+      "layout": "Immersive 'Focus Mode'. 100vh layout, no main nav.",
+      "left_panel": "Question display (large legible text) + optional webcam feed in a strict rectangular container (no rounded corners for webcam).",
+      "right_panel": "Large textarea for answer input. Use mono font (JetBrains Mono) for a 'terminal/technical' feel.",
+      "timer": "Large fixed header or bottom bar. Red/Danger text when under 2 minutes.",
+      "voice_toggle": "Prominent button with pulsing animation when active."
+    },
+    "ai_feedback_modal": {
+      "layout": "Dense data overlay. Use Shadcn Dialog (max-w-4xl).",
+      "verdict_badge": "Large uppercase badge (Selected: bg-emerald-500/10 text-emerald-500 border-emerald-500/20).",
+      "scores": "Radial progress circles for confidence. Horizontal progress bars for communication/accuracy.",
+      "suggested_answer": "Collapsible accordion or distinct blockquote area with left border highlight (border-l-4 border-primary bg-zinc-900 p-4)."
+    },
+    "performance_analytics": {
+      "charts": "Recharts library. Dark mode styling required (grid lines stroke='#27272A', text fill='#A1A1AA').",
+      "radar_chart": "Use for skill assessment (Technical, Communication, Confidence, Speed).",
+      "line_chart": "Use for interview scores over time.",
+      "bar_chart": "Use for role-based comparison."
+    },
+    "history_table": {
+      "style": "Shadcn Table. Flat, no alternating row colors. Hover row changes bg-zinc-900/50. Status chips for Selected/Rejected."
+    }
+  },
+  "asset_library": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/7562087/pexels-photo-7562087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Futuristic blue circuit patterned wall. Use with heavy dark overlay (bg-black/60) for landing page hero or auth screen background."
+      },
+      {
+        "category": "feature_highlight",
+        "url": "https://images.unsplash.com/photo-1625838144804-300f3907c110?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxkZXZlbG9wZXIlMjBjb2RpbmclMjBkYXJrfGVufDB8fHx8MTc3NjQ1MzY5N3ww&ixlib=rb-4.1.0&q=85",
+        "description": "Dark coding monitor. Use for the Software Developer role card or feature grid."
+      },
+      {
+        "category": "user_avatar_placeholder",
+        "url": "https://images.pexels.com/photos/262391/pexels-photo-262391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Professional headshot against dark background. Use for default user avatar or testimonials."
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "instructions": "Use Lucide React for consistent line weights. Stroke width 1.5 for larger icons, 2 for small inline icons."
+    }
+  },
+  "critical_agent_instructions": [
+    "You MUST read and strictly adhere to this entire design_guidelines.json for your implementation.",
+    "Do NOT use HTML native date/select/dialog elements for advanced interactions; always adapt Shadcn.",
+    "Ensure ALL interactive elements include 'data-testid' attributes (e.g., data-testid='start-interview-btn').",
+    "Never use 'Inter', 'Roboto', or 'Open Sans' for headings. Cabinet Grotesk is mandated.",
+    "Do not use generic pill-shaped buttons. Use sharp or very slightly rounded corners (max 4px).",
+    "All charts MUST have a transparent background to blend into the dark theme, using the designated accent/text colors.",
+    "Never use placeholders (via.placeholder.com). Use ONLY the URLs provided in the asset_library."
+  ]
+}
